@@ -16,6 +16,8 @@ This project demonstrates a Linux host security assessment within a controlled v
 
 Enumerated listening TCP and UDP ports and identified their associated processes using the following command:
 
+![Listening Ports](09-linux-listening-ports.png)
+
 `sudo ss -tulnp`
 
 **Findings:**
@@ -31,6 +33,8 @@ This assessment provided visibility into the host's network attack surface and a
 
 Reviewed the host firewall configuration using:
 
+![UFW Firewall Status](10-ufw-firewall-status.png)
+
 `sudo ufw status verbose`
 
 **Findings:**
@@ -44,6 +48,8 @@ Reviewed the host firewall configuration using:
 ## 3. Running Service Enumeration
 
 Enumerated active system services using systemctl to identify background processes and potentially unnecessary services.
+
+![Running Linux Services](11-linux-running-services.png)
 
 **Services identified:**
 
@@ -61,6 +67,8 @@ Reviewed the running services to identify potential attack surface reduction opp
 ## 4. Authentication Log Correlation
 
 Analyzed successful and failed SSH authentication events using:
+
+![SSH Authentication Log Analysis](12-ssh-authentication-log-analysis.png)
 
 `sudo journalctl -u ssh | grep -Ei "accepted|failed password"`
 
